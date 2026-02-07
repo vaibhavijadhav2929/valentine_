@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tell Me Your Valentine 💕</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/modal.css">
+</head>
+
+<body>
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts-bg" id="floatingHearts"></div>
+
+    <!-- Landing Page -->
+    <div class="landing-page" id="landingPage">
+        <div class="landing-card">
+            <div class="landing-header">
+                <div class="heart-icon">💕</div>
+                <h1 class="landing-title">Tell Me Your Valentine</h1>
+                <p class="landing-subtitle">Unlock a special surprise just for her, one day at a time</p>
+            </div>
+
+            <form class="valentine-form" id="valentineForm">
+                <div class="form-group">
+                    <label for="realName">
+                        <span class="label-icon">💖</span>
+                        Your Valentine's Real Name
+                    </label>
+                    <input type="text" id="realName" class="form-input" placeholder="Enter her beautiful name..."
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="nickname">
+                        <span class="label-icon">🔐</span>
+                        Enter Secret Password
+                    </label>
+                    <input type="password" id="nickname" class="form-input" placeholder="Hint: What do you call her?"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="selectedDate">
+                        <span class="label-icon">📅</span>
+                        Enter Date (DD-MM)
+                    </label>
+                    <input type="text" id="selectedDate" class="form-input" placeholder="e.g. 14-02" maxlength="5"
+                        required>
+                </div>
+
+                <button type="submit" class="unlock-btn">
+                    <span class="btn-text">Unlock Today's Love</span>
+                    <span class="btn-icon"></span>
+                </button>
+            </form>
+
+            <div class="landing-footer">
+                <p class="footer-text">Made with endless love 💖</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content (Hidden Initially) -->
+    <div class="main-content hidden" id="mainContent">
+        <!-- Day Content Container -->
+        <div class="day-container" id="dayContainer">
+            <!-- Content will be dynamically inserted here -->
+        </div>
+
+        <!-- Back Button -->
+        <button class="back-btn" id="backBtn">
+            <span>← Choose Another Day</span>
+        </button>
+    </div>
+
+
+    <!-- Custom Cute Modal (Hidden Initially) -->
+    <div id="customModal" class="modal-overlay hidden">
+        <div class="cute-modal">
+            <div class="modal-header">
+                <span class="modal-emoji">🚧</span>
+            </div>
+            <h2 id="modalTitle" class="modal-title">Wait!</h2>
+            <p id="modalMessage" class="modal-message">Message goes here</p>
+            <button class="modal-btn" onclick="closeCustomModal()">Okay! 💕</button>
+        </div>
+    </div>
+
+    <!-- Audio Element for Background Music (Optional) -->
+    <audio id="bgMusic" loop>
+        <source src="assets/romantic-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
